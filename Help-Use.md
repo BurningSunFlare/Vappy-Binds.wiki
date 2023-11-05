@@ -7,7 +7,7 @@ Configs are the type of binds you are on, for example...
 * Zombie Config
 etc etc.
 
-Holding Right Bumper will let you change your config.[^1]
+Holding Right Bumper will let you change your config[^1].
 Holding Right Bumper and then pressing Left Stick after will take you back the the Main config.
 > [!Note]
 > If you are on the second main config, you will need to do it twice to go back to the first config.
