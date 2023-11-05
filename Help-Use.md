@@ -2,9 +2,9 @@
 
 Holding Left Bumper is used to activate whatever config you are on.
 Configs are the type of binds you are on, for example...
-* -Main Config
-* -Prop Config
-* -Zombie Config.
+* Main Config
+* Prop Config
+* Zombie Config.
 etc etc.
 
 Holding Right Bumper will let you change your config.
