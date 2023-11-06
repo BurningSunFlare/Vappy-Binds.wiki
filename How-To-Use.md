@@ -16,6 +16,9 @@ and then pressing Left Stick after will take you back the the Main config.
 > [!Note]
 > If you are on the second main config, you will need to do it twice to go back to the first config.
 
+Button Test
+
+
 ![A_Button](https://cdn.discordapp.com/attachments/1170906413992771614/1170997343340990464/XboxSeriesX_AEdit.png?ex=655b1342&is=65489e42&hm=9782ec11c7e5031185ff9f65dca6dfe06f6c1947d5bcdb1e18e686fdaaae4fa2&)
 ![B_Button](https://cdn.discordapp.com/attachments/1170906413992771614/1171010075226288198/XboxSeriesX_B.png?ex=655b1f1e&is=6548aa1e&hm=cd378bc13eb15836fecf09c053f6d52fdea171980ff5f27f73288197d4b589d0&)
 ![X_Button](https://cdn.discordapp.com/attachments/1170906413992771614/1171012461239992381/XboxSeriesX_X.png?ex=655b2157&is=6548ac57&hm=8311f0e34255c00a352a1c73551814f42e0e194949c1525e281f4495e3c5f1c1&)
