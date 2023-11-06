@@ -7,7 +7,7 @@ If you try spawning in L4D1 survivors without spawning in their props first, it 
 
 If you try spawning in a Witch Bride, without spawning in their props first, it will cause a crash.
 >[!IMPORTANT]
->Spawning in the models allow they textures and models to precache into memory(ram) to be used.
+>Spawning in the models allow their textures and models to precache into memory(ram) to be used.
 >Without it, it will try to spawn the entity without the proper textures and models, resulting in a crash.
 
 ### [&#x200B;](#) Quick Resume. 
