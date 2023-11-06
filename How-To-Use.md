@@ -13,6 +13,8 @@ Holding Right Bumper
 ![RB](https://cdn.discordapp.com/attachments/1170906413992771614/1171011063685333084/XboxSeriesX_RBEdit.png?ex=655b2009&is=6548ab09&hm=e79e4704c125179df53d5d4f32112d54e92d7c35080a25ecf80bc8bc1b211214&)
 and then pressing Left Stick after will take you back the the Main config.
 > If you are in the text menu, you have to be at the very top where it says "Vappy's Vadose Vscript"
+
+
 > [!Note]
 > If you are on the second main config, you will need to do it twice to go back to the first config.
 
