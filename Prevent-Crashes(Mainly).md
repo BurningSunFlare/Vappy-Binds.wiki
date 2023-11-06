@@ -13,7 +13,7 @@ If you try spawning in a Witch Bride, without spawning in their props first, it 
 Quick Resume. Quick Resume specifically on L4D2, is very risky. If you want to shut off your xbox, thats fine.
 Just do not open another game, as it causes unusual behavior when quick resuming the game.
 >Turning off a console below the Series X|S such as the xbox one is totally fine as well. My xbox one lasted 2 weeks without a crash,
-until I ultimately wanted to play tf2 on there so I lost the game's progress.
+until I ultimately wanted to play tf2 on there, so I lost the game's progress.
 
 Deleting things you don't understand.
 Spamming the delete/kill button usually causes a crash. Why? Because there are entities that you cannot SEE that get removed and
