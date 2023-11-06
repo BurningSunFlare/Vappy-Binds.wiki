@@ -7,7 +7,7 @@ Configs are the type of binds you are on, for example...
 * Zombie Config(Hunters, Witches, Tanks...)
 
 
-Holding Right Bumper will let you change your config.
+Holding Right Bumper![RB](https://cdn.discordapp.com/attachments/1170906413992771614/1171011063685333084/XboxSeriesX_RBEdit.png?ex=655b2009&is=6548ab09&hm=e79e4704c125179df53d5d4f32112d54e92d7c35080a25ecf80bc8bc1b211214&) will let you change your config.
 
 Holding Right Bumper
 ![RB](https://cdn.discordapp.com/attachments/1170906413992771614/1171011063685333084/XboxSeriesX_RBEdit.png?ex=655b2009&is=6548ab09&hm=e79e4704c125179df53d5d4f32112d54e92d7c35080a25ecf80bc8bc1b211214&)
