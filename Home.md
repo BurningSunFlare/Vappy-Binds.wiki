@@ -1,3 +1,3 @@
-Welcome to the Vappy-Binds wiki! Everything here is important, so LISTEN UP!
+$${\color{aquamarine}Welcome} \space {\color{#FFFF}To } \space {\color{lightblue}Vappy's \space Vadose \space Vscript! }$$
 
-### [Learn About the Menu](https://github.com/BurningSunFlare/Vappy-Binds/wiki/Help)
+### [Learn About the Menu](https://github.com/BurningSunFlare/Vappy-Binds/wiki/Help) #
