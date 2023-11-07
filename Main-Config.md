@@ -34,3 +34,8 @@ Give All Weapons(Except M60.)
 
 ![Dpad_Right](https://cdn.discordapp.com/attachments/1170906413992771614/1170993446182461481/XboxSeriesX_Dpad_Right.png?ex=655b0fa1&is=65489aa1&hm=27aba0575dd80f7a6551f21920be99592e5c5cc5f71a8b221f59b8491c0c9d49&)
 Give All Items.
+
+![L_Stick](https://cdn.discordapp.com/attachments/1170906413992771614/1171013170110939187/XboxSeriesX_Left_Stick.png?ex=655b2200&is=6548ad00&hm=9c6ce5f9e8d5f065a9764e08a8ddb67a2a896a9e17c37cbdd97bce3ec8320760&)
+Respawns All Survivors
+![R_Stick](https://cdn.discordapp.com/attachments/1170906413992771614/1171013169850880050/XboxSeriesX_Right_Stick.png?ex=655b2200&is=6548ad00&hm=f77d7e9ff73d5cd491cbf7f350b28da8d5b76b6f337b1c275e347783a73c99a1&)
+Self Rainbow(Will Be Changed)
