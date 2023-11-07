@@ -16,4 +16,48 @@ Pink![Pink](https://cdn.discordapp.com/attachments/1170906413992771614/117125073
 Now, all you have to do is just Follow these in what color you want.
 
 ### [&#x200B;](#) Ability Pounce
->The infected gets a glow 
+>The infected who pounced gets the glow
+
+White ```Aglow```
+
+Red ```Aglow1```
+
+Bright_Red ```Aglow2```
+
+Yellow ```Aglow4```
+
+Green ```Aglow5```
+
+Cyan ```Aglow6```
+
+Light_Blue ```Aglow7```
+
+Blue ```Aglow8```
+
+Pink ```Aglow10```
+
+Default ```AglowRes```
+
+### [&#x200B;](#) Ghost Glows
+> The color of the ghosts when an infected is a ghost on the infected team
+
+White ```Gglow```
+
+Red ```Gglow1```
+
+Bright_Red ```Gglow2```
+
+Yellow ```Gglow4```
+
+Green ```Gglow5```
+
+Cyan ```Gglow6```
+
+Light_Blue ```Gglow7```
+
+Blue ```Gglow8```
+
+Pink ```Gglow10```
+
+### [&#x200B;](#) Infected Glows
+> The color of the Infected on the infected team
