@@ -3,3 +3,4 @@ $${\color{aquamarine}Welcome} \space {\color{#FFFF}To } \space {\color{lightblue
 > Pay attention to the title colors, they are the color of your corsshair  
 ### [Main Custom Config](https://github.com/BurningSunFlare/Vappy-Binds/wiki/Main-Config)  
 ### [Main Config Switcher](https://github.com/BurningSunFlare/Vappy-Binds/wiki/Main-Config-Switcher)
+### [Zombies](https://github.com/BurningSunFlare/Vappy-Binds/wiki/Zombies-Config)
