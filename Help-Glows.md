@@ -33,6 +33,9 @@ IHLglowRes
 IHCglowRes
 STSglowRes
 ```
+>[!IMPORTANT]
+> For any glow you dont want, keep it as DEFAULT/ RES!
+> This makes it so when you switch themes, it doesn't get mixed!
 
 ### [&#x200B;](#) Ability Pounce
 >The infected who pounced gets the glow
