@@ -1,4 +1,6 @@
 $${\color{lightblue}Custom\space Themes}$$
+### [BackPage](https://github.com/BurningSunFlare/Vappy-Binds/wiki/Help)
+
 Want to make your own theme, huh?
 Take note of these colors! We will use these!
 
