@@ -337,3 +337,11 @@ Blue ```STSglow8```
 Pink ```STSglow10```
 
 Default ```STSglowRes```
+
+
+### [&#x200B;](#) Animated Glows
+All I need is two colors to switch between! For example... red and green.
+
+I need two of these. One for when an item is far,
+
+and one where an item is interactable
