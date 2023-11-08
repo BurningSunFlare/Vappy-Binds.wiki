@@ -5,7 +5,7 @@ $${\color{#90FF90}Config \space Switch}$$
 ![RB](https://cdn.discordapp.com/attachments/1170906413992771614/1171011063685333084/XboxSeriesX_RBEdit.png?ex=655b2009&is=6548ab09&hm=e79e4704c125179df53d5d4f32112d54e92d7c35080a25ecf80bc8bc1b211214&) + 
 
 ![A_Button](https://cdn.discordapp.com/attachments/1170906413992771614/1170997343340990464/XboxSeriesX_AEdit.png?ex=655b1342&is=65489e42&hm=9782ec11c7e5031185ff9f65dca6dfe06f6c1947d5bcdb1e18e686fdaaae4fa2&)
-[Prop Selector]()
+[Prop Selector](https://github.com/BurningSunFlare/Vappy-Binds/wiki/Prop-Selector)
 
 ![B_Button](https://cdn.discordapp.com/attachments/1170906413992771614/1171010075226288198/XboxSeriesX_B.png?ex=655b1f1e&is=6548aa1e&hm=cd378bc13eb15836fecf09c053f6d52fdea171980ff5f27f73288197d4b589d0&)
 [Zombies](https://github.com/BurningSunFlare/Vappy-Binds/wiki/Zombies-Config)
