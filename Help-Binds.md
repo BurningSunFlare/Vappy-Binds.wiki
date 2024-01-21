@@ -36,6 +36,9 @@ BtnRB99_L
 ```
 >[!IMPORTANT]
 > For any Button you dont want, keep it as DEFAULT!!!
+
+```
+~~Command List~~
 1\NewClip(A) 
 2\Noclip 
 3\Fire 
@@ -67,3 +70,4 @@ BtnRB99_L
 29\Rainbloob(Rs) 
 30\lookatmespin(Rb)
 99\Nothing
+```
