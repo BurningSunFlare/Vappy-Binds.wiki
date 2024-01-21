@@ -59,7 +59,7 @@ BtnRB99_L
 18\Revive 
 19\Respawn 
 20\Respawn_All(Ls) 
-21\incrementvar net_graph 0 3 1 
+21\net_graph 0 3 1 
 22\cheater(B) 
 23\wirefr(X) 
 24\position(Y) 
