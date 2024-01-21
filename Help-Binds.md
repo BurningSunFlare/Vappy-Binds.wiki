@@ -42,20 +42,20 @@ BtnRB99_L
 1\NewClip(A) 
 2\Noclip 
 3\Fire 
-4\Boom 
-5\Smoke 
+4\Pipe Bomb
+5\Smoke Cloud
 6\TankFuck 
 7\CustThirdp 
 8\CustFirstp 
-9\ThirdPerson 
-10\ent_fire Info_Director ForcePanicEvent 
+9\ThirdPerson (Regular)
+10\Angry Mob
 11\Give Health 
-12\Give_Tank 
-13\Kill 
-14\FullPull
-15\DeleteThis 
-16\Incrementvar cl_viewmodelfovsurvivor 51 71 5 
-17\Incrementvar cl_fov 90 125 5 
+12\Give Tank 
+13\Kill
+14\Release Yourself From Grabs
+15\Delete Objects ( All )
+16\Fov Gun
+17\Fov
 18\Revive 
 19\Respawn 
 20\Respawn_All(Ls) 
@@ -63,7 +63,7 @@ BtnRB99_L
 22\cheater(B) 
 23\wirefr(X) 
 24\position(Y) 
-25\Say Imagine If Ninja Got A LOW Taper Fade 
+25\Say Imagine If Ninja Got A LOW Taper Fade ( Will change, I fricked up so this is a place holder )
 26\warp_far_survivor_here(Down) 
 27\gimmieall(Left) 
 28\gimmieitems(Right) 
