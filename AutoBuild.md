@@ -4,4 +4,4 @@ $${\color{aquamarine}AutoBuild}$$
 
 ### [Commands]()
 
-### [Entities]()
+### [Entities]( https://github.com/BurningSunFlare/Vappy-Binds/wiki/Entites )
