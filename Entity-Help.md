@@ -6,6 +6,7 @@ First things first. Make sure you get your Code Helper!
 
 here you scroll down and up and it will tell you what to put for you. Now let's modify let's say a trigger.
 
+$${\color{aquamarine}The\ Trigger\ Spawn}$$
 
 TriggerSpawn
 (
@@ -22,6 +23,7 @@ Muffin
 
 )
 
+$${\color{aquamarine}Editing\ Entity}$$
 
 okay, now lets edit it. I will now use the code helper to help me put things where they go
 
@@ -93,6 +95,8 @@ Player.gravity
 )
 
 So, now we get ammo, low gravity, but when we exit the trigger, we will reset our gravity back to normal. I recommend a delay when exiting with this because if you somehow enter and exit really fast, you'll be stuck with the low gravity.
+
+$${\color{aquamarine}Gravity\ For\ Non\ Triggers}$$
 
 For things that AREN'T triggers, you can instead add a delay! let me show you how this is done
 
