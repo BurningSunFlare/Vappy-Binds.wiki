@@ -1,6 +1,6 @@
 $${\color{aquamarine}AutoBuild}$$
 
-### [Getting Started]()
+### [Getting Started](https://github.com/BurningSunFlare/Vappy-Binds/wiki/AutoBuild-Help)
 
 ### [Commands]()
 
