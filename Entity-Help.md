@@ -9,6 +9,7 @@ here you scroll down and up and it will tell you what to put for you. Now let's 
 $${\color{aquamarine}The\ Trigger\ Spawn}$$
 
 TriggerSpawn
+
 (
 
 1
