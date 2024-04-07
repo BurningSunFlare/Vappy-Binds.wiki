@@ -79,3 +79,6 @@ Muffin
 
 As you can see, the number went back to 1, and it is still Muffin. As of now, you can only spawn in trigger_multiples. So you have to put Trigger_Multiple there, and the origin, and then how big it is ( 50 50 100 ). Please use the TEXT MENU Config for this.
 
+>[!IMPORTANT]
+> Triggers will not do anything WITHOUT editing their Keyvalues
+> Please see ###[Entities]( https://github.com/BurningSunFlare/Vappy-Binds/wiki/Entites )
