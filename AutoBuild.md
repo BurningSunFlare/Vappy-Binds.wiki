@@ -1,7 +1,7 @@
 $${\color{aquamarine}AutoBuild}$$
 
-###[Getting Started]()
+### [Getting Started]()
 
-###[Commands]()
+### [Commands]()
 
-###[Entities]()
+### [Entities]()
