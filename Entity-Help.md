@@ -77,6 +77,7 @@ Player.gravity
 Now, we will get ammo AND half gravity! That's literally it. It's that simple. Please note that things like gravity will stay permanently until on a ladder OR until you include a way to reset it! with trigger, I recommend to use Oput.onendtouch and set the gravity to 1. That way when you leave the trigger, it will reset your gravity back to 1! This can be used to make you low grav in certain areas ONLY. Here's an example
 
 EditEnt
+
 (
 
 1
@@ -103,6 +104,7 @@ For things that AREN'T triggers, you can instead add a delay! let me show you ho
 
 
 EditEnt/EditProp
+
 (
 
 69
