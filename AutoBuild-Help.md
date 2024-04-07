@@ -3,13 +3,21 @@ $${\color{aquamarine}Autobuild\ Help}$$
 For your props, all you need to do is mark down the color, the origin( where the prop is ), and the angles of them. You also need to number each of your props and give a small name that will be used through the entire autobuild. To start with props, please use the FORGE config. you can use // at the end of text to tell me what you're trying to do if you're confused with something anywhere. If ANY color is ABOVE 255, please FIX IT! You don't have to, but lets say Red is 265... it is actually 15 because 255 is the max, so it rolls over.
 
 Autobuild // This must be here as this means HEY! This is a prop!
+
 (
+
 1 // 1st prop
+
 Muffin // Muffin. Will never change through the entire autobuild
+
 "5Ap5" // This is the prop. When you spawn a prop, it will show this
+
 "-5733.97 7123.38 292.031" // Origin/Position
+
 "15 255 255" // Color
+
 "0 270 0" // angles
+
 )
 
 
