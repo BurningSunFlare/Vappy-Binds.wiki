@@ -1,5 +1,5 @@
 $${\color{aquamarine}Entity}$$
 
-### [Getting Started]()
+### [Getting Started](https://github.com/BurningSunFlare/Vappy-Binds/wiki/Entity-Help)
 
 ### [Triggers]()
