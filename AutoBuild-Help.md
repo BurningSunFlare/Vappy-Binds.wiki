@@ -81,4 +81,4 @@ As you can see, the number went back to 1, and it is still Muffin. As of now, yo
 
 >[!IMPORTANT]
 > Triggers will not do anything WITHOUT editing their Keyvalues
-> Please see ### [Entities]( https://github.com/BurningSunFlare/Vappy-Binds/wiki/Entites )
+> Please see [Entities]( https://github.com/BurningSunFlare/Vappy-Binds/wiki/Entites )
