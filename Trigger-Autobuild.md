@@ -22,7 +22,7 @@ This means DO THIS when the ENTIRE team (excluding the dead I think) exits this
 
 $${\color{aquamarine}Wait> Oput.wait}$$
 
-This is a keyvalue that goes with ontrigger. example... if we set this to 2, then every OnTrigger output <Oput.ontrigger> will execute every 2 seconds while INSIDE the trigger. Basically thing of it as a loop, it will keep doing it over and over again
+This is a keyvalue that goes with ontrigger. example... if we set this to 2, then every OnTrigger output <Oput.ontrigger> will execute every 2 seconds while INSIDE the trigger. Basically think of it as a loop, it will keep doing it over and over again
 
 $${\color{aquamarine}OnTrigger> Oput.ontrigger}$$
 
