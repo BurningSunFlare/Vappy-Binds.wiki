@@ -5,3 +5,5 @@ $${\color{aquamarine}Welcome} \space {\color{#FFFF}To } \space {\color{lightblue
 ### [Learn About the Menu](https://github.com/BurningSunFlare/Vappy-Binds/wiki/Help)
 
 ### [Configs](https://github.com/BurningSunFlare/Vappy-Binds/wiki/Configs)
+
+### [Vscript Help](https://github.com/BurningSunFlare/Vappy-Binds/wiki/Vscripting-tutorial)
