@@ -4,7 +4,7 @@ First things first. Make sure you get your Code Helper!
 
 ![!](https://github.com/BurningSunFlare/Vappy-Binds/blob/main/AutoBuild/Code%20Help.png)
 
-here you scroll down and up and it will tell you what to put for you. Now let's modify let's say a trigger.
+here you scroll down and up and it will tell you what to put for you. Now let's modify let's say a trigger. First let me spawn the trigger.
 
 $${\color{aquamarine}The\ Trigger\ Spawn}$$
 
