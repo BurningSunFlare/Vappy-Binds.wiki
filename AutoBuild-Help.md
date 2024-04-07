@@ -55,3 +55,15 @@ Muffin
 That's pretty much all you have to do for props.
 
 Now Let's get to triggers...
+
+TriggerSpawn
+(
+1
+Muffin
+"Trigger_Multiple"
+"2524.078613 555.151672 128.054276"
+"50 50 100" 
+)
+
+As you can see, the number went back to 1, and it is still Muffin. As of now, you can only spawn in trigger_multiples. So you have to put Trigger_Multiple there, and the origin, and then how big it is ( 50 50 100 ). Please use the TEXT MENU Config for this.
+
