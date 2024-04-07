@@ -2,6 +2,8 @@ $${\color{aquamarine}Autobuild\ Help}$$
 
 For your props, all you need to do is mark down the color, the origin( where the prop is ), and the angles of them. You also need to number each of your props and give a small name that will be used through the entire autobuild. To start with props, please use the FORGE config. you can use // at the end of text to tell me what you're trying to do if you're confused with something anywhere. If ANY color is ABOVE 255, please FIX IT! You don't have to, but lets say Red is 265... it is actually 15 because 255 is the max, so it rolls over.
 
+$${\color{aquamarine}Props}$$
+
 Autobuild // This must be here as this means HEY! This is a prop!
 
 (
@@ -57,7 +59,7 @@ Muffin
 
 That's pretty much all you have to do for props.
 
-Now Let's get to triggers...
+$${\color{aquamarine}Triggers}$$
 
 TriggerSpawn
 
