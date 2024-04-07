@@ -20,6 +20,9 @@ Muffin // Muffin. Will never change through the entire autobuild
 
 )
 
+>[!IMPORTANT]
+> cAsInG MATTERS! if you do autobuild instead of AutoBuild, it will BREAK!
+> However... things inside "" don't matter. you can do "5ap5"
 
 Autobuild
 
