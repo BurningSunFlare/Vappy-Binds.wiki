@@ -3,6 +3,7 @@ $${\color{aquamarine}Input3}$$
 > [!TIP]
 > where you see SP or Num, it means the next input(s) require these.
 
+> [!TIP]
 > Example:
 EditEnt
 (
