@@ -24,7 +24,7 @@ num
 
 name
 
-x
+Output
 
 Option.pcc
 
