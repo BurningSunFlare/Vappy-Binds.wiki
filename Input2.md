@@ -13,3 +13,25 @@ message = print text on screen aka like a text menu
 echo = print a message to console ( Useless on xbox unless you have an RGH )
 
 color = color something ( Not implemented )
+
+$${\color{aquamarine}Example}$$
+
+EditEnt
+
+(
+
+num
+
+name
+
+x
+
+Option.pcc
+
+x
+
+x
+
+x
+
+)
