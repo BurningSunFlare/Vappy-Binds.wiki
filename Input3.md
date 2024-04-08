@@ -12,7 +12,7 @@ Oput.onstarttouch,
 Option.pcc,
 Player.gravity,
 NUM,
-Delay,
+Delay
 )
 
 All of the following start with: Player.
