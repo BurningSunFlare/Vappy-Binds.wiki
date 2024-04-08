@@ -6,13 +6,13 @@ $${\color{aquamarine}Input3}$$
 > Example:
 EditEnt
 (
-1
-MTes
-Oput.onstarttouch
-Option.pcc
-Player.gravity
-VALUE_HERE!
-Delay
+1,
+MTes,
+Oput.onstarttouch,
+Option.pcc,
+Player.gravity,
+VALUE_HERE!,
+Delay,
 )
 
 All of the following start with: Player.
