@@ -6,3 +6,5 @@ $${\color{aquamarine}Entity}$$
 
 ### [2.Input](https://github.com/BurningSunFlare/Vappy-Binds/wiki/Input2)
 
+### [3.Input](https://github.com/BurningSunFlare/Vappy-Binds/wiki/Input3)
+
