@@ -11,7 +11,7 @@ MTes,
 Oput.onstarttouch,
 Option.pcc,
 Player.gravity,
-VALUE_HERE!,
+NUM,
 Delay,
 )
 
