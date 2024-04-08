@@ -2,4 +2,7 @@ $${\color{aquamarine}Entity}$$
 
 ### [Getting Started](https://github.com/BurningSunFlare/Vappy-Binds/wiki/Entity-Help)
 
-### [Triggers](https://github.com/BurningSunFlare/Vappy-Binds/wiki/Trigger-Autobuild)
+### [1.Entity Outputs](https://github.com/BurningSunFlare/Vappy-Binds/wiki/Outputs)
+
+### [2.Input](https://github.com/BurningSunFlare/Vappy-Binds/wiki/Input2)
+
